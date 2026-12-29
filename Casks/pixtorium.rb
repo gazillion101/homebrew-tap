@@ -1,6 +1,6 @@
 cask "pixtorium" do
-  version "0.8.1"
-  sha256 "884e08c7f98e625fc9979d324b8af2d5d932c9f2e070b2ce615165ed4c1077be"
+  version "0.8.2"
+  sha256 "77392b70a5ce2e9b81032055167dd72e669893dff86473482eb332c31ce7c222"
 
   url "https://pixtorium.com/downloads/pixtorium-#{version}-macos-arm64.dmg"
   name "Pixtorium"
